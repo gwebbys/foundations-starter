@@ -2,7 +2,7 @@
 
 
 ## Overview
-In this homework you will create a functioning game of rock paper scissors using functions, loops, and if/elif/else statements.
+In this homework you will create a functioning game of rock paper scissors using functions, loops, and if/elif/else statements. The goal is to create the game between two players who choose between rock, paper, or scissors for each round. You will have to code a way to determine wins, losses, and ties and make sure that the game lasts a total of 3 non-tied rounds.
 
 ## Task 1:
 Write out a function that asks each player to input "rock," "paper," or "scissors." for each round. There should be 3 rounds.
