@@ -7,6 +7,7 @@
 z = ("\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n")
 
 def rpc():
+    
     global player1points
     global player2points
     player1points =0
@@ -59,11 +60,7 @@ def rpc():
         print("Score:" + str(player1points) + "-" + str(player2points))
 
 def main():
-    """
-    This is where you will create the rock paper scissors game.
-    There are no parameters that you need. Follow the tasks on
-    README.md for instructions
-    """
+    
     rpc()
    
     print("Final score:" + str(player1points) + "-" + str(player2points))
